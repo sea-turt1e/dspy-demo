@@ -156,10 +156,8 @@ def main():
     # MIPROv2 が自動生成した命令文を確認
     for i, predictor in enumerate(optimized_program.predictors()):
         print(f"\n  Predictor {i}:")
-        if hasattr(predictor, "extended_signature"):
-            sig = predictor.extended_signature
-            if sig.instructions:
-                print(f"    命令文: {sig.instructions[:200]}...")
+        if hasattr(predictor, "signature") and predictor.signature.instructions:
+            print(f"    命令文: {predictor.signature.instructions[:200]}...")
         if hasattr(predictor, "demos") and predictor.demos:
             print(f"    Few-shot 例の数: {len(predictor.demos)}")
 

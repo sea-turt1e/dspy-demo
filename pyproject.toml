@@ -6,7 +6,7 @@ readme = "README.md"
 requires-python = ">=3.12"
 dependencies = [
     "datasets>=4.5.0",
-    "dspy>=3.1.3",
+    "dspy[optuna]>=3.2.1",
     "ipdb>=0.13.13",
     "python-dotenv>=1.2.1",
 ]
