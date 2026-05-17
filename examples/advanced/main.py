@@ -1,5 +1,5 @@
 """
-DSPy Advanced デモ - PyCon mini Shizuoka
+DSPy Advanced デモ
 =========================================
 DSPy 3.2.x の新機能を紹介するアドバンスドデモです。
 

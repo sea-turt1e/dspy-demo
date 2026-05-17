@@ -1,5 +1,5 @@
 """
-DSPy デモ - PyCon mini Shizuoka
+DSPy デモ
 ================================
 DSPy と MIPROv2 を使った LLM アプリケーションの自動最適化デモです。
 タスク: GSM8K（数学文章題）
@@ -17,7 +17,7 @@ DSPy と MIPROv2 を使った LLM アプリケーションの自動最適化デ�
 
 def main():
     print("=" * 60)
-    print("DSPy デモ - PyCon mini Shizuoka")
+    print("DSPy デモ")
     print("=" * 60)
     print()
     print("DSPy と MIPROv2 を使った LLM アプリケーションの自動最適化デモです。")

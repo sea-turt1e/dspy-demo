@@ -1,4 +1,4 @@
-# DSPy デモ - PyCon mini Shizuoka
+# DSPy デモ
 
 DSPy と MIPROv2 を使った LLM アプリケーションの自動最適化デモです。
 
