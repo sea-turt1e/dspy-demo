@@ -11,6 +11,7 @@ DSPy の基本コンセプトを学びます。
   uv run python 01_basics.py
 """
 
+import dspy_demo.env_check  # noqa: F401  eMudhra 対応: Python / certifi のバージョン確認
 import os
 
 import dspy

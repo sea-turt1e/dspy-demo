@@ -14,6 +14,7 @@ Part 3 で保存した最適化済みプログラムを読み込み、
   optimized_gsm8k.json が生成されていること。
 """
 
+import dspy_demo.env_check  # noqa: F401  eMudhra 対応: Python / certifi のバージョン確認
 import os
 
 import dspy

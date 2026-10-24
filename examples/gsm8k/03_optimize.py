@@ -16,6 +16,7 @@ MIPROv2 の仕組み（3ステップ）:
   uv run python 03_optimize.py
 """
 
+import dspy_demo.env_check  # noqa: F401  eMudhra 対応: Python / certifi のバージョン確認
 import os
 
 import dspy

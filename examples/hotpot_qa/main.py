@@ -14,6 +14,8 @@ DSPy と MIPROv2 を使った LLM アプリケーションの自動最適化デ�
   export OPENAI_API_KEY="sk-..."
 """
 
+import dspy_demo.env_check  # noqa: F401  eMudhra 対応: Python / certifi のバージョン確認
+
 
 def main():
     print("=" * 60)
